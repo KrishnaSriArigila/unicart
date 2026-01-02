@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unicart | Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <h1 class="logo">Unicart</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<!-- PRODUCTS SECTION -->
+<section class="products">
+    <h2>Handmade Products</h2>
+    <p>Discover authentic creations directly from local artisans</p>
+
+    <div class="product-grid">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card">
+            <img src="images/saree.jpeg" alt="Handloom Saree">
+            <h3>Handloom Cotton Saree</h3>
+            <p>By Lakshmi • Andhra Pradesh</p>
+            <h4>₹2,499</h4>
+            <button onclick="addToCart('Handloom Cotton Saree', 2499)">Add to Cart</button>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card">
+            <img src="images/pickle.webp" alt="Homemade Pickle">
+            <h3>Homemade Mango Pickle</h3>
+            <p>By Sita • Telangana</p>
+            <h4>₹299</h4>
+            <button onclick="addToCart('Homemade Mango Pickle', 299)">Add to Cart</button>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card">
+            <img src="images/decor.webp" alt="Eco Decor">
+            <h3>Eco-friendly Bamboo Decor</h3>
+            <p>By Ramesh • Odisha</p>
+            <h4>₹799</h4>
+            <button onclick="addToCart('Eco-friendly Bamboo Decor', 799)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CART SCRIPT -->
+<script src="js/cart.js"></script>
+
+</body>
+</html>
+
